@@ -1,0 +1,170 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Wedding invitations · Web Hub</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#fcf8ef;color:#382b24;text-align:center;font:18px Georgia,serif}header,nav{display:flex;justify-content:space-between;align-items:center;padding:20px 5vw}header{font:italic bold 25px Georgia}a{color:inherit;text-decoration:none}.pill{background:var(--ink,#382b24);color:white;border-radius:40px;padding:14px 23px;font:14px Arial}small,nav,b,footer{font:600 11px Arial;letter-spacing:2px;text-transform:uppercase}h1,h2{font-weight:400;margin:12px 0 24px;letter-spacing:-.05em;font-size:clamp(44px,5vw,90px)}i{color:#a87435}main{padding:3vh 5vw}section{display:flex;gap:2.5vw;margin:36px auto;max-width:1220px}article{flex:1;color:var(--ink)}figure{margin:0;overflow:hidden;border-radius:50% 50% 4px 4px;aspect-ratio:.83;position:relative}figure:after{content:"";position:absolute;inset:8px;border:1px solid #ffe4a1;border-radius:inherit}figure div{height:100%;background-image:var(--photo);background-size:cover;background-position:var(--pos) 28%;transition:transform .8s}a:hover figure div{transform:scale(1.05)}article:nth-child(2) figure{border-radius:45% 45% 0 0 / 20% 20% 0 0}article:nth-child(3) figure{border-radius:50% 50% 0 0 / 39% 39% 0 0}article small{display:block;margin-top:23px}h2{font-size:clamp(27px,2.6vw,48px);margin:10px 0}aside{background:var(--paper);color:var(--ink);min-height:100svh;display:grid;grid-template-columns:45% auto;align-items:center}aside figure{height:100svh;width:100%;border-radius:0}aside figure div{background-size:cover;background-position:var(--pos) 28%}nav{padding:20px 5%;letter-spacing:1px}address{font-style:normal;padding:4vh 6%;animation:rise .75s both}address h1{font-style:italic}p{line-height:1.5;margin:14px auto;max-width:390px}hr{width:70px;border:0;border-top:1px solid #b58b48;margin:22px auto}footer{padding:24px;letter-spacing:1px}.pill{display:inline-block}@keyframes rise{from{opacity:0;transform:translateY(14px)}}@media(max-width:760px){section,aside{display:block}article{margin:0 auto 40px;max-width:400px}aside figure{height:43svh}aside figure div{background-size:cover}address{padding:10px 4% 24px}address h1{font-size:10vw;margin:8px 0}p{font-size:16px;margin:9px auto}hr{margin:12px auto}nav{padding:15px}header{font-size:22px}.pill{padding:12px 17px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}#collection{max-width:1050px;margin:55px auto 18px;border-top:1px solid #dccbb9;padding-top:38px}#collection>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,350px),1fr));gap:22px;margin-top:24px}#collection a{display:flex;text-align:left;align-items:center;gap:5%;background:#f4e7d4;color:#623519;padding-right:3%;border-radius:90px 8px 8px 90px;overflow:hidden}#collection a+a{background:#f6e3df;color:#743b46}#collection b{width:38%;aspect-ratio:1;flex:none;background:url(gold.png) left 33.2% / 200% 400%;border-radius:50%;display:grid;align-items:end;justify-content:center;padding-bottom:12%;color:white;text-shadow:0 1px 4px black;font-size:10px}#collection a+a b{background:url(rose.png) top / 100% 200%}#collection em{display:block;font-size:clamp(24px,2.4vw,36px);margin-bottom:6px}#collection span{font-size:15px}#collection a:hover em{text-decoration:underline}#collection small{display:block;margin-top:14px;font-size:10px;letter-spacing:1px}
+</style><style>
+button,input,select,textarea{font:16px Georgia;padding:13px;border:1px solid currentColor;color:inherit;background:transparent;border-radius:9px}button{cursor:pointer}button.pill{border:none}#more{display:block;margin:14px auto;border-radius:35px;font:14px Arial}#full{color:var(--ink);background:var(--paper)}.band{padding:64px 6vw}.dark{background:var(--ink);color:var(--paper)}.band h2{font:italic clamp(36px,5vw,68px) Georgia;letter-spacing:-.04em;margin:16px 0 26px}.clock{display:flex;justify-content:center;gap:5vw;margin:30px auto}.clock span{font-size:clamp(30px,5vw,62px)}.clock small{display:block;font-size:10px;margin-top:8px}.rows,form{max-width:460px;margin:auto;text-align:left}.rows div{padding:18px 0;border-top:1px solid #b58b4877;display:flex;gap:22px}.rows time{width:90px;font-style:italic}.band p{max-width:510px}form label{display:block;margin:14px 0}input,select,textarea{display:block;width:100%;margin-top:7px;background:#fff9}form .pill{width:100%}#full a.pill{margin:10px}.dark button{border-radius:32px;margin:15px}.band [role=status]{font-style:italic}.band [role=status]:empty{display:none}#order{padding:32px 6vw 54px}#order a{margin:10px}#order p{font-size:16px}aside figure{overflow:hidden;position:relative}aside figure div{width:100%;height:100%;background-size:cover} @media(min-width:761px){aside figure div{position:absolute;width:max(100%,50svh);left:50%;transform:translateX(-50%)}}
+</style><style>
+#veil{position:fixed;inset:0;z-index:50;overflow:auto;background:radial-gradient(ellipse at 50% 28%,#ffe39c25,transparent 58%),var(--tone);color:#fff1cd;display:grid;place-items:center;transition:opacity .65s,transform .8s}
+body:has(#veil){overflow:hidden}
+#veil.leaving{opacity:0;transform:scale(1.08);pointer-events:none}
+#veil:before,#veil:after{content:'';position:fixed;inset:13px;pointer-events:none;border:1px solid #eccc8777;border-radius:120px 120px 0 0}
+#veil:after{inset:19px;border-color:#eccc8744}
+#veil .inside{padding:48px 30px;max-width:660px;position:relative;animation:rise 1s both}
+#veil svg{width:min(38vw,21svh,190px);display:block;margin:0 auto 20px;filter:drop-shadow(0 0 13px #ffcd68aa);stroke:#ffdf94;fill:none;stroke-width:1.45;stroke-linecap:round;stroke-linejoin:round}
+#veil svg path{stroke-dasharray:600;animation:writeGold 2.7s ease-out both}
+@keyframes writeGold{from{stroke-dashoffset:600}to{stroke-dashoffset:0}}
+#veil svg g{transform-origin:center;animation:spinGold 55s linear infinite}
+@keyframes spinGold{to{transform:rotate(360deg)}}
+#veil h1{font:italic clamp(36px,7svh,75px)/1.08 Georgia;letter-spacing:-.05em;margin:22px auto 15px}#veil small{color:#ffdb92;line-height:1.8}
+#veil p{font:italic clamp(16px,2.5svh,22px)/1.55 Georgia;max-width:420px}
+#veil .seal{background:linear-gradient(115deg,#d7ad60,#fff0bc,#e5b66a);color:#312415;border:0;border-radius:50px;margin:22px auto 13px;padding:16px 30px;font:600 12px Arial;letter-spacing:2px;text-transform:uppercase}
+#veil a{display:block;font:13px Arial;padding:8px}
+.spark{position:absolute;left:var(--x);top:100%;height:4px;width:4px;background:#ffe491;border-radius:100%;box-shadow:0 0 8px #ffd584;animation:floatUp var(--d) linear infinite;animation-delay:var(--delay);pointer-events:none}
+@keyframes floatUp{0%,100%{opacity:0}30%,70%{opacity:.8}100%{transform:translate(25px,-100svh)}}
+#prayer{font:italic 20px/1.5 Georgia;margin:20px auto;max-width:400px}
+#replay{background:none;border:0;font:12px Arial;text-decoration:underline;text-underline-offset:4px}
+#full .band{position:relative}.band:before{content:'✧';display:block;font-size:32px;color:#b8904b;margin-bottom:18px}
+#full form{padding:24px;border:1px solid #b58b4866;border-radius:20px;background:#ffffff4a}
+#full form input,#full form textarea,#full form select{font-family:Arial,sans-serif}
+#full button:disabled{opacity:.65}#full .consent{font:14px/1.6 Arial}#full .consent input{width:18px;height:18px;display:inline;vertical-align:middle;margin:0 6px 0 0}
+@media(prefers-reduced-motion:reduce){.spark{display:none}}
+</style><style>
+body{background:#fdf8ee}header{border-bottom:1px solid #bca37566}header .pill,#order .pill{background:#243e32}main{padding-top:34px}main h1{font-size:clamp(43px,5.2vw,78px);margin:10px 0 26px}#rates{max-width:1120px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+#rates button{position:relative;text-align:left;padding:20px;border-radius:12px;background:#fffdf7;border:1px solid #c9b792;color:#453226;transition:background .3s}
+#rates button[aria-pressed=true]{background:#213f34;color:#fff9ea;box-shadow:0 6px 16px #0001}
+#rates strong{font:normal 25px Georgia;display:block}#rates span{display:block;font:14px/1.45 Arial;margin:10px 0 14px}#rates em{font:normal 20px Georgia;color:#915c21}#rates [aria-pressed=true] em{color:#f5ce8a}#rates button:after{content:'○';position:absolute;right:15px;top:17px;font-size:21px}#rates [aria-pressed=true]:after{content:'✓';color:#ffdf9a}
+#choice{font:15px/1.45 Arial;margin:25px auto 0;max-width:700px}main section{margin:24px auto;max-width:1080px}article figure{aspect-ratio:1.03}
+#brand{position:fixed;bottom:10px;right:12px;z-index:80;color:#fff4d9;background:#20190ec4;border:1px solid #cdb689;padding:7px 12px;border-radius:24px;font:italic 16px Georgia;pointer-events:none}
+.band:after{content:'Web Hub  ·  Sample';display:block;font:italic 16px Georgia;opacity:.55;margin:32px auto 0}
+#veil .seal{display:block;height:95px;width:95px;margin:20px auto 8px;border-radius:50%;border:4px double #f5c996;color:#ffdfbb;box-shadow:0 4px 10px #0007,inset 0 0 0 4px #752d29,inset 0 0 9px 6px #f2b289;background:radial-gradient(circle at 35% 25%,#cf7461,#8b3831 62%,#66251b);font:italic 30px Georgia;text-transform:none;padding:0;letter-spacing:-1px;transition:transform .4s}
+#veil .seal:hover{transform:rotate(-8deg) scale(1.08)}#veil .inside{padding-block:38px}#veil svg{width:min(29vw,16svh,160px);margin-bottom:12px}#veil h1{margin:12px auto}#veil .tap{font:11px Arial;letter-spacing:2px;color:#ffe0a1}
+dialog{padding:0;background:#fcf7eb;color:#31261e;border:0;border-radius:16px;max-width:94vw;max-height:93svh}dialog::backdrop{background:#17130fe6}dialog img,dialog video{width:min(85vw,37svh);display:block;margin:auto;max-height:66svh;object-fit:contain;background:#26170e}dialog .row{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:10px 15px;font:16px Georgia}dialog .row button{padding:7px 11px;font:14px Arial}dialog .pill{display:inline-block;margin:10px auto 15px}#order{padding-bottom:65px}
+@media(max-width:760px){#rates{grid-template-columns:1fr;gap:8px}#rates button{padding:12px 12px 12px 38px}#rates button:after{left:11px;right:auto;top:9px}#rates strong{font-size:18px}#rates em{font-size:15px;position:absolute;right:10px;top:14px}#rates span{font-size:13px;margin:5px 0 0}main h1{font-size:38px}main{padding-top:22px}#choice{margin-top:16px}#brand{font-size:13px}article figure{aspect-ratio:1.02}}
+@media(max-width:370px){#rates em{display:block;position:static;margin-top:5px}}
+</style><body><script>
+const hub='https://www.facebook.com/61564556837310/',data=[
+['Sinhala','Tharushi','Kavindu','සුබ මංගලම්','Poruwa ceremony','Kandy','20270417','17 April 2027','10:30 AM','103000','123000','#344b39','#f7f5e7','Join us as we step onto the Poruwa and begin our life together.'],
+['Hindu','Meera','Arjun','திருமண அழைப்பிதழ்','Muhurtham','Jaffna','20270612','12 June 2027','9:00 AM','090000','110000','#87251f','#fff0da','With the blessings of our families, we invite you to witness our vows before the sacred fire.'],
+['Muslim','Amina','Yusuf','بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيمِ','Nikah','Colombo','20270821','21 August 2027','4:00 PM','160000','180000','#114942','#edf6ef','By the grace of Allah, we invite you to share in the joy of our Nikah and keep us in your duas.']]
+const photo=j=>'<figure style="--pos:50%;--photo:url(art'+j+'.webp)"><div role="img" aria-label="'+data[j][0]+' wedding illustration"></div></figure>'
+function draw(){
+let j=data.findIndex(d=>d[0].toLowerCase()==location.hash.slice(1))
+if(j<0)document.body.innerHTML='<header><a href="./#collection">← Web Hub</a><a class=pill href="'+hub+'">Enquire ↗</a></header><main><small>The wedding collection &nbsp; / &nbsp; Sri Lanka</small><h1>How will you say <i>“I do”?</i></h1><section>'+data.map(([s,a,b],k)=>'<article style="--ink:'+data[k][11]+'"><a href="#'+s.toLowerCase()+'">'+photo(k)+'<small>'+s+' wedding</small><h2>'+a+' <i>&</i> '+b+'</h2>Open invitation →</a></article>').join('')+'</section></main>'
+else{
+let [s,a,b,g,c,l,d,date,t,start,end,ink,paper,copy]=data[j]
+document.body.innerHTML='<aside style="--ink:'+ink+';--paper:'+paper+'">'+photo(j)+'<div><nav><a href="./#collection">← Collection</a><a href="#'+data[(j+1)%3][0].toLowerCase()+'">Next style →</a></nav><address><small>'+s+' wedding</small><p>'+g+'</p><h1>'+a+' <i>&</i> '+b+'</h1><p>'+copy+'</p><hr><b>'+c+'</b><p>'+date+' · '+t+'<br>'+l+', Sri Lanka</p><a class=pill target=_blank rel=noopener href="https://calendar.google.com/calendar/render?action=TEMPLATE&ctz=Asia%2FColombo&text='+encodeURIComponent('Sample wedding • '+a+' & '+b+' – '+c)+'&dates='+d+'T'+start+'/'+d+'T'+end+'&location='+l+',Sri+Lanka">Add to calendar</a></address><footer>Sample invitation · <a href="'+hub+'">Message Web Hub ↗</a></footer></div></aside>'
+}scrollTo(0,0)}
+onhashchange=draw;draw()
+</script><script>
+let timer
+function expand(){
+clearInterval(timer)
+const j=data.findIndex(d=>d[0].toLowerCase()===location.hash.slice(1))
+const order='<div id="order"><small>Web Hub · Sri Lanka</small><h2>Make it yours</h2><p>Send us your wedding date, preferred style and venue for a personalised quote.</p><a class="pill" href="'+hub+'" target="_blank" rel="noopener">Message Web Hub ↗</a></div>'
+if(j<0){document.title='Wedding invitations · Web Hub';document.body.insertAdjacentHTML('beforeend',order);return}
+const [s,a,b,g,c,l,d,date,t,start,end,ink,paper]=data[j]
+const [venue,arrival,meal,story,attire]=[
+['Earl’s Regency','10:00 AM','12:00 PM','Our first walk around Kandy Lake ended in a downpour. We shared one umbrella, missed the bus and stayed for tea. Years later, we still take the long way home.','Traditional or formal attire'],
+['Jetwing Jaffna','8:30 AM','10:30 AM','We met over a game of carrom at a family gathering. Arjun still claims he let Meera win. Our families have been waiting for this rematch ever since.','Traditional festive attire'],
+['Cinnamon Grand Colombo','3:30 PM','5:30 PM','Our families introduced us over tea. We spent the afternoon talking about books and the places we hoped to see. Today we begin that journey together.','Modest formal attire']][j]
+document.title=a+' & '+b+' · '+date
+document.querySelector('address').insertAdjacentHTML('beforeend','<button id="more">Explore the day & RSVP ↓</button>')
+document.body.insertAdjacentHTML('beforeend',`<div id="full" style="--ink:${ink};--paper:${paper}">
+<div class="band dark"><small>${a} & ${b} · ${date}</small><h2>Until we say “I do”</h2><div class="clock"></div><button id="share">Share invitation ↗</button><p id="shared" role="status"></p></div>
+<div class="band"><small>How we met</small><h2>Our story</h2><p>${story}</p><hr><small>With love from both families</small></div>
+<div class="band" style="background:#b58b4814"><small>${date} · Sri Lanka time</small><h2>The celebration</h2><div class="rows"><div><time>${arrival}</time>Guest arrival</div><div><time>${t}</time>${c}</div><div><time>${meal}</time>${['Wedding lunch','Wedding feast','Reception & refreshments'][j]}</div></div><p>${attire}</p><hr><small>Sample venue</small><h2>${venue}</h2><p>${l}, Sri Lanka</p><a class="pill" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(venue+' '+l+' Sri Lanka')}">View directions ↗</a></div>
+<div class="band"><small>RSVP · Live demo</small><h2>Will you join us?</h2><p>Try the guest experience with a fictional name. Please leave out personal details.</p><form><label>Your name<input required maxlength="65" placeholder="Guest name" autocomplete="off"></label><label>Attendance<select><option>Joyfully attending</option><option>Unable to attend</option></select></label><label id="party">Guests including you<select><option>1</option><option>2</option><option>3</option><option>4</option></select></label><label>Message for the couple (optional)<textarea maxlength="300"></textarea></label><button class="pill">Preview my reply</button></form><p id="reply" role="status"></p></div><div class="band dark"><small>With love</small><h2>${a} & ${b}</h2><a href="./#collection">View all three invitations ↑</a></div>${order}</div>`)
+const q=x=>document.querySelector(x)
+q('#more').onclick=()=>q('#full').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})
+const tick=()=>{let n=Math.floor((new Date(d.slice(0,4)+'-'+d.slice(4,6)+'-'+d.slice(6)+'T'+start.slice(0,2)+':'+start.slice(2,4)+':00+05:30')-Date.now())/1000)
+q('.clock').innerHTML=n<=0?'With gratitude for your love':[Math.floor(n/86400),Math.floor(n/3600)%24,Math.floor(n/60)%60,n%60].map((x,i)=>'<span>'+String(x).padStart(2,'0')+'<small>'+['Days','Hours','Min','Sec'][i]+'</small></span>').join('')}
+tick();timer=setInterval(tick,1000)
+q('#share').onclick=async()=>{try{if(navigator.share)await navigator.share({title:document.title,url:location.href});else{await navigator.clipboard.writeText(location.href);q('#shared').textContent='Invitation link copied'}}catch(e){if(e.name!=='AbortError')q('#shared').textContent=location.href}}
+const f=q('form'),[nameField,answer,count,note]=f.elements
+f.oninput=()=>{q('#party').hidden=!!answer.selectedIndex;q('#reply').textContent=''}
+
+}
+addEventListener('hashchange',expand);expand()
+</script>
+<script>
+function ceremony(){
+let j=data.findIndex(d=>d[0].toLowerCase()===location.hash.slice(1))
+if(j<0)return
+let [style,a,b,g,,, ,date]=data[j]
+let [tone,title,blessing,symbol]=[
+['#16392e','Blessings of the Triple Gem','May the blessings of the Buddha, the Dhamma and the Sangha guide our home in kindness and peace.','M100 135 Q59 107 100 53 Q141 107 100 135Z M100 135 Q47 134 46 78 Q86 83 100 135 M100 135 Q153 134 154 78 Q114 83 100 135 M43 112 Q55 149 100 135 Q145 149 157 112 M65 149 H135'],
+['#680f21','Om Sri Ganeshaya Namaha','May Lord Ganesha bless our union, remove obstacles from our path and fill our home with joy.','M100 96 C67 84 101 60 101 39 C104 58 134 79 100 96Z M100 95 Q90 87 101 73 Q112 88 100 95 M46 99 Q100 113 154 99 Q100 174 46 99Z M99 137 L88 149 H112 L101 137 M71 84 L56 75 M129 84 L144 75 M85 57 L74 46 M115 57 L126 46'],
+['#073c41','In the name of Allah','May Allah bless you both, shower His blessings upon you and bring you together in goodness.','M115 48 A53 53 0 1 0 151 122 A48 48 0 0 1 115 48Z M131 62 L136 80 L153 85 L136 90 L131 108 L126 90 L109 85 L126 80Z']
+][j]
+function openBlessing(){
+if(document.getElementById('veil'))return
+let veil=document.createElement('div')
+veil.id='veil';veil.style.setProperty('--tone',tone);veil.setAttribute('role','dialog');veil.setAttribute('aria-modal','true');veil.setAttribute('aria-label',title)
+veil.innerHTML=Array.from({length:36},(_,i)=>'<span class="spark" style="--x:'+i*37%100+'%;--d:'+(7+i%9)+'s;--delay:-'+i%13+'s"></span>').join('')+`<div class="inside"><svg aria-hidden="true" viewBox="0 0 200 200"><g><circle cx="100" cy="100" r="91" stroke-opacity=".35"/><circle cx="100" cy="100" r="79" stroke-dasharray="1 5"/>${Array.from({length:24},(_,i)=>'<polygon points="100,3 103,12 100,17 97,12" transform="rotate('+i*15+' 100 100)"/>').join('')}</g><path d="${symbol}"/></svg><small>${title}</small><h1>${a} &amp; ${b}</h1><p>${blessing}</p><small>${date}</small><br><button class="seal" aria-label="Open invitation">${a[0]}&amp;${b[0]}</button><div class="tap">TAP THE SEAL TO OPEN</div><a href="./#collection">Back to collection</a></div>`
+document.body.append(veil)
+let btn=veil.querySelector('button'),back=veil.querySelector('a')
+btn.focus({preventScroll:true})
+btn.onclick=()=>{veil.classList.add('leaving');setTimeout(()=>{veil.remove();document.querySelector('#more')?.focus({preventScroll:true})},matchMedia('(prefers-reduced-motion: reduce)').matches?0:650)}
+veil.onkeydown=e=>{if(e.key==='Escape')btn.click();if(e.key==='Tab'){e.preventDefault();(document.activeElement===btn?back:btn).focus()}}
+}
+document.querySelector('address').insertAdjacentHTML('beforeend','<button id="replay">Replay blessing</button>')
+document.querySelector('#replay').onclick=openBlessing
+
+document.querySelectorAll('#full .dark')[1].insertAdjacentHTML('beforeend','<p id="prayer">'+blessing+'</p>')
+openBlessing()
+const form=document.querySelector('form'),[guest,attending,size,message]=form.elements,send=form.querySelector('button'),feedback=document.querySelector('#reply')
+if(location.hostname!=='webhub-wedding-invitations.vercel.app'){
+  send.textContent='Preview my reply'
+  form.onsubmit=e=>{e.preventDefault();feedback.textContent='Sample only. Your reply was not sent.'}
+  return
+}
+send.insertAdjacentHTML('beforebegin','<label class="consent"><input type="checkbox" required> I agree to send this sample reply to Web Hub. It will be deleted after about 24 hours.</label>')
+send.textContent='Send demo RSVP'
+let receipt=crypto.randomUUID()
+form.onsubmit=async e=>{
+e.preventDefault()
+if(!guest.value.trim()){feedback.textContent='Please enter a sample name.';return}
+if(send.disabled)return
+send.disabled=true;send.textContent='Sending…'
+try{
+let result=await fetch('https://bblamnwbcswjbsaqpwsb.supabase.co/rest/v1/wedding_replies',{method:'POST',headers:{apikey:'sb_publishable_QXglCKjDFje2dUGUWKefnA_Hk82novV','Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify({id:receipt,guest:guest.value.trim(),party_size:attending.selectedIndex?0:Number(size.value),message:message.value.trim(),invitation:style}),signal:AbortSignal.timeout(12000)})
+if(!result.ok)throw Error()
+form.hidden=true;feedback.textContent='Thank you, '+guest.value.trim()+'! Web Hub received your sample reply. No real booking was made.'
+}catch{feedback.textContent='We could not confirm your reply. Please try again or message Web Hub.';send.textContent='Try again';send.disabled=false}
+feedback.scrollIntoView({block:'center'})
+}
+}
+addEventListener('hashchange',ceremony);ceremony()
+</script><script>
+const formats=[['Normal invitation','A single JPG card to send on WhatsApp.','1,500','View card'],['Video invitation','A portrait MP4 with music and an animated door reveal.','4,500','Play video'],['E-invitation','A wedding website with blessings, RSVP, maps and a countdown.','9,500','Open website']]
+let selected=2
+function shop(){
+document.body.insertAdjacentHTML('beforeend','<div id="brand" aria-hidden="true">Web Hub · Sample</div>')
+const main=document.querySelector('main')
+if(!main)return
+main.querySelector('h1').innerHTML='Choose your <i>invitation</i>'
+main.querySelector('section').insertAdjacentHTML('beforebegin','<div id="rates" aria-label="Invitation packages">'+formats.map(([name,desc,price])=>'<button><strong>'+name+'</strong><em>From LKR '+price+'</em><span>'+desc+'</span></button>').join('')+'</div><div id="choice" aria-live="polite"></div>')
+const buttons=main.querySelectorAll('#rates button')
+function update(n){
+selected=n
+buttons.forEach((btn,k)=>btn.setAttribute('aria-pressed',k===n))
+document.querySelector('#choice').textContent='Choose a wedding style to preview your '+formats[n][0].toLowerCase()+'.'
+main.querySelectorAll('article a').forEach((link,j)=>{
+link.lastChild.textContent=formats[n][3]+' →'
+link.href=n===2?'#'+data[j][0].toLowerCase():data[j][0]+(n?'.mp4':'.jpg')
+link.onclick=n===2?null:e=>{e.preventDefault();preview(j,n)}
+})
+}
+buttons.forEach((btn,n)=>btn.onclick=()=>update(n));update(selected)
+main.insertAdjacentHTML('beforeend','<div id="collection"><small>Web Hub · E-invitations from LKR 9,500</small><h2>Two new <i>designs</i></h2><div><a href="golden.html"><b>Web Hub</b><span><em>Golden Doors</em>A Tamil wedding in six scenes<small>Play invitation →</small></span></a><a href="blush.html"><b>Web Hub</b><span><em>Blush Letter</em>A rose-sealed floral invitation<small>Open letter →</small></span></a></div></div>')
+main.querySelector('h1').insertAdjacentHTML('afterend','<a href="#collection" style="display:inline-block;margin-bottom:18px;text-decoration:underline;text-underline-offset:5px">Explore two new E-invitations ↓</a>')
+if(location.hash==='#collection')requestAnimationFrame(()=>document.getElementById('collection')?.scrollIntoView())
+document.querySelector('#order p').textContent='Message Web Hub with your wedding date, invitation package and preferred style for a final quote. These are watermarked samples.'
+}
+function preview(j,n){
+let modal=document.createElement('dialog'),style=data[j][0],item=formats[n]
+modal.setAttribute('aria-label',style+' '+item[0])
+modal.innerHTML='<div class="row">'+style+' · '+item[0]+'<button>Close ×</button></div>'+(n?'<video playsinline controls autoplay controlslist="nodownload" src="'+style+'.mp4"></video>':'<img src="'+style+'.jpg" alt="'+style+' invitation by Web Hub">')+'<a class="pill" href="'+hub+'" target="_blank" rel="noopener">Enquire · From LKR '+item[2]+' ↗</a>'
+document.body.append(modal);modal.onclose=()=>{modal.querySelector('video')?.pause();modal.remove()};modal.querySelector('button').onclick=()=>modal.close();modal.showModal()
+}
+addEventListener('hashchange',shop);shop()
+</script></body></html>
