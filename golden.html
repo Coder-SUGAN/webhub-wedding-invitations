@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Golden Doors · Web Hub</title>
+<style>
+*{box-sizing:border-box}body{margin:0;text-align:center;font:17px Georgia,serif}a,button{color:inherit;text-decoration:none}button{cursor:pointer;background:none;border:none;font:inherit}nav,footer{display:flex;align-items:center;justify-content:space-between;height:54px;padding:0 15px;margin:auto;width:min(100%,570px);font:14px Arial}nav i{font:italic bold 21px Georgia}main{position:relative;margin:auto;overflow:hidden;container-type:inline-size;box-shadow:0 18px 60px #24071933}main:after{content:"WEB HUB   •   SAMPLE";position:absolute;z-index:10;bottom:2%;left:50%;transform:translateX(-50%);color:white;background:#30170ea8;border-radius:20px;padding:7px 13px;white-space:nowrap;font:600 10px Arial;letter-spacing:2px;pointer-events:none}main:before{content:"";position:absolute;inset:0;z-index:9;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='200'%3E%3Ctext x='65' y='120' transform='rotate(-30 100 100)' fill='%23908078' opacity='.21' font-size='22' font-style='italic'%3EWeb Hub%3C/text%3E%3C/svg%3E")}small{font:600 2.8cqw Arial;letter-spacing:.16em;text-transform:uppercase}h1,h2,p{margin:.4em 0;font-weight:400}footer a{border-bottom:1px solid;padding:5px 0}button:focus-visible,a:focus-visible{outline:3px solid #bf8532;outline-offset:-3px}
+
+body{background:radial-gradient(#633321,#210e09);color:#ffe3ab}
+main{width:min(100%,max(285px,calc(50svh - 76px)),480px);aspect-ratio:1/2;color:#70231a;background:#ffebc9;isolation:isolate}
+section,.door{position:absolute;inset:0;background:url(gold.png) 0 0/200% 200%;padding:19% 10% 0;font-size:4.6cqw;line-height:1.35}
+section{opacity:0;transition:opacity .7s}section.on{opacity:1}section.on div{animation:rise 1s both}h1{font:italic 9.2cqw Georgia;letter-spacing:-.05em;margin:.22em 0}h2{font:italic 7cqw Georgia;margin:.32em 0}strong{font:12cqw Georgia;color:#a56213}
+.door{z-index:2;pointer-events:none;clip-path:inset(36% 50% 0 0);animation:open 1.65s forwards;transform-origin:left}.right{clip-path:inset(36% 0 0 50%);transform-origin:right}
+@keyframes open{to{transform:scaleX(0);filter:brightness(.6)}}@keyframes rise{from{opacity:0;transform:translateY(12px)}}@keyframes drift{to{transform:translate(12cqw,220cqw) rotate(640deg)}}
+.petal{position:absolute;top:-6%;background:linear-gradient(#ffe3cf,#e68179);width:2cqw;height:3cqw;border-radius:90% 0;animation:drift 8s linear infinite;opacity:.8;z-index:4}
+aside{display:flex;justify-content:center;align-items:center;gap:12px;height:44px}aside button{padding:9px 14px}aside span{font:12px Arial;letter-spacing:2px}#venue{display:inline-block;font-size:4cqw;border-bottom:1px solid}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.petal,.door{display:none}}
+</style><body><nav><a href="./#collection">← All invitations</a><i>Web Hub</i></nav><main>
+<section class="on"><div><small>திருமண அழைப்பிதழ்</small><h1>Meera &amp; Arjun</h1>With our families, we invite you<br>to celebrate our wedding.</div></section>
+<section><div><small>The groom</small><h1>Arjun</h1>Son of Lakshmi<br>&amp; Ravi Kumar</div></section>
+<section><div><small>The bride</small><h1>Meera</h1>Daughter of Anjali<br>&amp; Siva Rajan</div></section>
+<section style="background-position:100% 0"><div><small>Our engagement</small><h2>One little question.<br>One joyful yes.</h2>And now, our wedding day.</div></section>
+<section style="background-position:0 100%"><div><small>With Lord Ganesha’s blessings</small><h2>Wedding ceremony</h2>Saturday<br><strong>12</strong><br>June 2027 · 9.00 am<p>Jetwing Jaffna<br>Sri Lanka</p><a id="venue" href="https://www.google.com/maps/search/?api=1&query=Jetwing+Jaffna" target="_blank" rel="noopener">View map ↗</a></div></section>
+<section style="background-position:100% 100%"><div><small>Save the date</small><h1>Meera &amp; Arjun</h1>12 June 2027 · Jaffna<p>We’d love your blessings.</p></div></section>
+</main><aside><button id="prev" aria-label="Previous scene">←</button><span></span><button id="play">Pause</button><button id="next" aria-label="Next scene">→</button></aside><footer><span>From LKR 9,500</span><a href="https://www.facebook.com/61564556837310/" target="_blank" rel="noopener">Personalise this design ↗</a></footer><script>
+const main=document.querySelector('main'),scenes=[...main.querySelectorAll('section')],playBtn=document.querySelector('#play')
+let i=0,timer,playing=!matchMedia('(prefers-reduced-motion: reduce)').matches
+for(let k=0;k<19;k++){let petal=document.createElement('i');petal.className='petal';petal.style.cssText='left:'+(Math.random()*98-8)+'%;animation-delay:-'+Math.random()*9+'s;animation-duration:'+(7+Math.random()*6)+'s';main.append(petal)}
+function show(n){
+clearTimeout(timer)
+main.querySelectorAll('.door').forEach(d=>d.remove())
+if(n===3&&i===2){for(let cls of ['door','door right']){let d=document.createElement('div');d.className=cls;main.append(d)}}
+i=n
+scenes.forEach((s,k)=>{s.classList.toggle('on',i===k);s.inert=i!==k})
+document.querySelector('aside span').textContent=(i+1)+' / 6'
+if(i===5)playing=false
+playBtn.textContent=i===5?'Replay':playing?'Pause':'Play'
+if(playing)timer=setTimeout(()=>show(i+1),[4200,3600,3600,5100,8500][i])
+}
+playBtn.onclick=()=>{playing=!playing;show(i===5?0:i)}
+document.querySelector('#prev').onclick=()=>show((i+5)%6)
+document.querySelector('#next').onclick=()=>show((i+1)%6)
+show(0)
+</script></body></html>
