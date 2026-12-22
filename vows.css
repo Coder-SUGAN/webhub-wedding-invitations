@@ -1,0 +1,38 @@
+*{box-sizing:border-box}
+body{margin:0;--paper:#fcf8eb;--ink:#234733;--gold:#ffdf97;--image:url(poruwa.webp);background:var(--paper);color:var(--ink);text-align:center;font:18px/1.6 Georgia,serif}
+.muslim{--paper:#f6f3e6;--ink:#073931;--image:url(nikah.webp)}
+.hindu{--ink:#430908;--paper:#fff2d9;--image:url(art1.webp)}
+.christian{--ink:#092559;--paper:#faf8f4;--image:url(church.webp)}
+a,button{color:inherit;cursor:pointer}
+.top,.bottom{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:15px 5%;color:var(--gold);background:var(--ink);font:14px Arial}
+.top a,.bottom a,.action{text-decoration:underline;text-underline-offset:4px}
+.top{position:relative;z-index:30}
+.mark{position:fixed;z-index:50;bottom:11px;right:12px;border:1px solid #ffe7aa75;border-radius:40px;background:#1a140ecc;color:white;font:italic 14px Georgia;padding:7px 14px;pointer-events:none}
+body:after{content:"";position:fixed;inset:0;z-index:45;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='280' height='270'%3E%3Ctext x='72' y='130' transform='rotate(-30 100 100)' fill='%23908270' opacity='.14' font-size='24' font-style='italic'%3EWeb Hub%3C/text%3E%3C/svg%3E")}
+.scene{background:linear-gradient(#051f1b40,#071d18b8 70%,#091d18e8),var(--image) center/cover;color:white;display:grid;place-items:center;min-height:94svh;position:relative;padding:66px 22px}
+.scene:before,.panel:before{content:"";position:absolute;inset:15px;border:1px solid #f6d994aa;pointer-events:none}
+.muslim .scene:before{border-radius:50% 50% 0 0 / 33% 33% 0 0}
+.scene h1{font:italic clamp(52px,8vw,112px)/1.03 Georgia;margin:26px auto;text-shadow:0 3px 20px #0006}
+.scene b{font:normal 34px Georgia;color:var(--gold);display:block;margin:.25em 0}
+.scene a,.kicker{font:600 11px/1.7 Arial;letter-spacing:.2em;text-transform:uppercase}
+.scene a{display:inline-block;padding:20px}
+.scene div,#hero h1,.christian main>section:first-child h1{animation:arrive 1.4s both}
+@keyframes arrive{from{opacity:0;transform:translateY(18px)}}
+.bloom{position:absolute;top:0;left:var(--x);width:6px;height:6px;border-radius:50% 0;background:#ffecbb99;animation:fall 10s linear infinite;animation-delay:var(--d);pointer-events:none}
+@keyframes fall{from{opacity:0}30%{opacity:.9}to{top:94%;transform:rotate(270deg);opacity:0}}
+.panel{position:relative;padding:clamp(72px,10vw,135px) 8%;overflow:hidden}
+.panel h2{font:italic clamp(40px,6vw,78px)/1.1 Georgia;letter-spacing:-.04em;margin:20px 0}
+.panel p{max-width:520px;margin:20px auto}
+.panel.dark{background:var(--ink);color:var(--gold)}
+.panel img{display:block;margin:36px auto 0;width:min(100%,380px);aspect-ratio:4/5;object-fit:cover;border-radius:240px 240px 6px 6px;box-shadow:0 0 0 5px var(--paper),0 0 0 6px #b58f55}
+.panel time{display:block;font-size:26px}
+.clock{display:flex;max-width:600px;margin:42px auto 0;justify-content:space-evenly}
+.clock span{font:11px Arial;text-transform:uppercase}
+.clock b{display:block;font:clamp(28px,6vw,60px) Georgia}
+.action{display:inline-block;font:16px Arial;padding:15px;margin:5px}
+.panel details{max-width:540px;margin:18px auto;border-block:1px solid #bc9569;padding:16px}
+.panel summary{cursor:pointer}
+.panel button{font:16px Georgia;border:1px solid;border-radius:40px;background:none;margin:6px;padding:12px 19px}
+.panel button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.bottom{padding-bottom:60px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}.bloom{display:none}}

@@ -11,30 +11,23 @@ section{opacity:0;transition:opacity .7s}section.on{opacity:1}section.on div{ani
 .petal{position:absolute;top:-6%;background:linear-gradient(#ffe3cf,#e68179);width:2cqw;height:3cqw;border-radius:90% 0;animation:drift 8s linear infinite;opacity:.8;z-index:4}
 aside{display:flex;justify-content:center;align-items:center;gap:12px;height:44px}aside button{padding:9px 14px}aside span{font:12px Arial;letter-spacing:2px}#venue{display:inline-block;font-size:4cqw;border-bottom:1px solid}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.petal,.door{display:none}}
-</style><body><nav><a href="./#collection">← All invitations</a><i>Web Hub</i></nav><main>
+main{aspect-ratio:auto;overflow:visible}section{position:relative;aspect-ratio:1/2;opacity:1;overflow:hidden}main:after{position:fixed;bottom:10px}main:before{position:fixed}footer{margin-bottom:48px}section:nth-child(2),section:nth-child(3){aspect-ratio:auto;background:#ffedcf;padding:12% 5%;border-bottom:1px solid #ce9d56}section:nth-child(2) div,section:nth-child(3) div{border:1px solid #ce9d56;padding:7%}section.on div{animation:rise 1s both}</style><body><nav><a href="./#collection">← All invitations</a><i>Web Hub</i></nav><main>
 <section class="on"><div><small>திருமண அழைப்பிதழ்</small><h1>Meera &amp; Arjun</h1>With our families, we invite you<br>to celebrate our wedding.</div></section>
 <section><div><small>The groom</small><h1>Arjun</h1>Son of Lakshmi<br>&amp; Ravi Kumar</div></section>
 <section><div><small>The bride</small><h1>Meera</h1>Daughter of Anjali<br>&amp; Siva Rajan</div></section>
 <section style="background-position:100% 0"><div><small>Our engagement</small><h2>One little question.<br>One joyful yes.</h2>And now, our wedding day.</div></section>
 <section style="background-position:0 100%"><div><small>With Lord Ganesha’s blessings</small><h2>Wedding ceremony</h2>Saturday<br><strong>12</strong><br>June 2027 · 9.00 am<p>Jetwing Jaffna<br>Sri Lanka</p><a id="venue" href="https://www.google.com/maps/search/?api=1&query=Jetwing+Jaffna" target="_blank" rel="noopener">View map ↗</a></div></section>
 <section style="background-position:100% 100%"><div><small>Save the date</small><h1>Meera &amp; Arjun</h1>12 June 2027 · Jaffna<p>We’d love your blessings.</p></div></section>
-</main><aside><button id="prev" aria-label="Previous scene">←</button><span></span><button id="play">Pause</button><button id="next" aria-label="Next scene">→</button></aside><footer><span>From LKR 9,500</span><a href="https://www.facebook.com/61564556837310/" target="_blank" rel="noopener">Personalise this design ↗</a></footer><script>
-const main=document.querySelector('main'),scenes=[...main.querySelectorAll('section')],playBtn=document.querySelector('#play')
-let i=0,timer,playing=!matchMedia('(prefers-reduced-motion: reduce)').matches
-for(let k=0;k<19;k++){let petal=document.createElement('i');petal.className='petal';petal.style.cssText='left:'+(Math.random()*98-8)+'%;animation-delay:-'+Math.random()*9+'s;animation-duration:'+(7+Math.random()*6)+'s';main.append(petal)}
-function show(n){
-clearTimeout(timer)
-main.querySelectorAll('.door').forEach(d=>d.remove())
-if(n===3&&i===2){for(let cls of ['door','door right']){let d=document.createElement('div');d.className=cls;main.append(d)}}
-i=n
-scenes.forEach((s,k)=>{s.classList.toggle('on',i===k);s.inert=i!==k})
-document.querySelector('aside span').textContent=(i+1)+' / 6'
-if(i===5)playing=false
-playBtn.textContent=i===5?'Replay':playing?'Pause':'Play'
-if(playing)timer=setTimeout(()=>show(i+1),[4200,3600,3600,5100,8500][i])
+</main><footer><span>Rs 1,500/-</span><a href="./?sample=golden#inquiry">Personalise this design ↗</a></footer><script>
+const scenes=document.querySelectorAll('section')
+const observer=new IntersectionObserver(entries=>entries.forEach(({target,isIntersecting})=>{
+if(!isIntersecting)return
+target.classList.add('on')
+if(target===scenes[3])for(let cls of ['door','door right']){let d=document.createElement('div');d.className=cls;target.append(d)}
+observer.unobserve(target)
+}),{threshold:.25})
+for(const scene of scenes){
+observer.observe(scene)
+for(let k=0;k<12;k++){let p=document.createElement('i');p.className='petal';p.style.cssText='left:'+Math.random()*92+'%;animation-delay:-'+Math.random()*9+'s';scene.append(p)}
 }
-playBtn.onclick=()=>{playing=!playing;show(i===5?0:i)}
-document.querySelector('#prev').onclick=()=>show((i+5)%6)
-document.querySelector('#next').onclick=()=>show((i+1)%6)
-show(0)
 </script></body></html>
